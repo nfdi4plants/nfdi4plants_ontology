@@ -6036,7 +6036,7 @@ name: ORF identifier
 def: "An identifier of an open reading frame." []
 
 [Term]
-id: obsolete_DPBO:0000035
+id: DPBO:0000189
 name: library strategy
 def: "Sequencing technique intended for a next generation sequencing library." []
 comment: term is redundant, please use GENEPIO:0001973
