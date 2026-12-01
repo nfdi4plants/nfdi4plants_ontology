@@ -5672,22 +5672,6 @@
     
 
 
-    <!-- http://purl.obolibrary.org/obo/obsolete_DPBO_0000035 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/obsolete_DPBO_0000035">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
-        <obo:IAO_0000115>Sequencing technique intended for a next generation sequencing library.</obo:IAO_0000115>
-        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/GENEPIO_0001973"/>
-        <oboInOwl:hasDbXref>GENEPIO:0001973</oboInOwl:hasDbXref>
-        <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
-        <oboInOwl:id>obsolete_DPBO:0000035</oboInOwl:id>
-        <rdfs:comment>term is redundant, please use GENEPIO:0001973</rdfs:comment>
-        <rdfs:label>library strategy</rdfs:label>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </owl:Class>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/operation_3198 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/operation_3198">
@@ -6229,6 +6213,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_0000035">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>Seurat is an R package designed for QC, analysis, and exploration of single-cell RNA-seq data. Seurat aims to enable users to identify and interpret sources of heterogeneity from single-cell transcriptomic measurements, and to integrate diverse types of single-cell data.</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/SWO_1100130"/>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
         <oboInOwl:id>DPBO:0000035</oboInOwl:id>
         <rdfs:label>obsolete_Seurat</rdfs:label>
@@ -8283,11 +8268,28 @@
     
 
 
+    <!-- https://purl.org/nfdi4plants/ontology/dpbo/DPBO_0000189 -->
+
+    <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_0000189">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
+        <obo:IAO_0000115>Sequencing technique intended for a next generation sequencing library.</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/GENEPIO_0001973"/>
+        <oboInOwl:hasDbXref>GENEPIO:0001973</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DPBO:0000189</oboInOwl:id>
+        <rdfs:comment>term is redundant, please use GENEPIO:0001973</rdfs:comment>
+        <rdfs:label>library strategy</rdfs:label>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </owl:Class>
+    
+
+
     <!-- https://purl.org/nfdi4plants/ontology/dpbo/DPBO_00002008 -->
 
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_00002008">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>Environmental feature level includes geographic environmental features. Compared to biome, feature is a descriptor of the more local environment. Examples include: harbor, cliff, or lake. </obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/ENVO_00002297"/>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
         <oboInOwl:id>DPBO:00002008</oboInOwl:id>
         <rdfs:label>obsolete_environment (feature)</rdfs:label>
@@ -8707,6 +8709,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000003">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of RNA-Seq</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0008896"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>PROTOCOLS_library strategy</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
@@ -8803,6 +8806,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000009">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of ssRNA-seq</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0008950"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>PROTOCOLS_library strategy</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
@@ -8819,6 +8823,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000010">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of ChIP-Seq</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0002692"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>PROTOCOLS_library strategy</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
@@ -8835,6 +8840,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000011">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of MNase-Seq</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0003751"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>PROTOCOLS_library strategy</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
@@ -8851,6 +8857,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000012">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of MBD-Seq</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0003750"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>PROTOCOLS_library strategy</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
@@ -8867,6 +8874,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000013">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of MRE-Seq</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0003748"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>PROTOCOLS_library strategy</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
@@ -8917,6 +8925,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000016">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of MeDIP-Seq</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0003749"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>PROTOCOLS_library strategy</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
@@ -8969,6 +8978,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000019">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of FAIRE-seq</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0004428"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>PROTOCOLS_library strategy</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
@@ -9006,6 +9016,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000021">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of RIP-Seq</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0005310"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>PROTOCOLS_library strategy</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
@@ -9022,6 +9033,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000022">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of ATAC-seq</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0007045"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>PROTOCOLS_library strategy</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
@@ -9038,6 +9050,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000023">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of ChIA-PET</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0008684"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>PROTOCOLS_library strategy</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
@@ -9054,6 +9067,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000024">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of Hi-C</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0007693"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>PROTOCOLS_library strategy</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
@@ -9085,6 +9099,7 @@
     <owl:Class rdf:about="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_1000026">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/dpbo#ObsoleteClass"/>
         <obo:IAO_0000115>placeholder def of fastq</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/EFO_0004155"/>
         <dpbo:ER_target>GEO_RNASEQ</dpbo:ER_target>
         <dpbo:ER_target_term>RAW FILES_file type</dpbo:ER_target_term>
         <oboInOwl:hasOBONamespace>DPBO</oboInOwl:hasOBONamespace>
