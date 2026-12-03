@@ -5758,6 +5758,7 @@
         <oboInOwl:hasRelatedSynonym>Experimental Randomisation</oboInOwl:hasRelatedSynonym>
         <oboInOwl:id>DPBO:0000001</oboInOwl:id>
         <rdfs:label>growth plot design</rdfs:label>
+        <rdfs:label>test duplicate</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://purl.org/nfdi4plants/ontology/dpbo/DPBO_0000001"/>
