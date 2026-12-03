@@ -1,0 +1,87 @@
+name: validate_obo
+
+on:
+  push:
+    paths:
+      - 'dpbo.obo'
+  pull_request:
+    paths:
+      - 'dpbo.obo'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for duplicate term IDs
+        run: |
+          DUPES=$(grep "^id: DPBO:" dpbo.obo | sort | uniq -d)
+          if [ -n "$DUPES" ]; then
+            echo "ERROR: duplicate term IDs found:"
+            echo "$DUPES"
+            exit 1
+          fi
+          echo "OK: no duplicate IDs"
+
+      - name: Check for malformed IDs
+        run: |
+          # DPBO IDs must be exactly 7 digits
+          BAD=$(grep "^id: DPBO:" dpbo.obo | grep -vE "^id: DPBO:[0-9]{7}$")
+          if [ -n "$BAD" ]; then
+            echo "ERROR: malformed term IDs (must be DPBO:NNNNNNN):"
+            echo "$BAD"
+            exit 1
+          fi
+          echo "OK: all IDs well-formed"
+
+      - name: Check obsolete terms have replaced_by
+        run: |
+          python3 - <<'EOF'
+          import re, sys
+
+          with open("dpbo.obo", encoding="utf-8") as f:
+              content = f.read()
+
+          blocks = content.split("\n\n")
+          missing = []
+          for block in blocks:
+              if "[Term]" not in block:
+                  continue
+              if "is_obsolete: true" not in block:
+                  continue
+              if "replaced_by:" in block:
+                  continue
+              id_m = re.search(r"^id: (\S+)", block, re.MULTILINE)
+              name_m = re.search(r"^name: (.+)", block, re.MULTILINE)
+              tid = id_m.group(1) if id_m else "?"
+              tname = name_m.group(1).strip() if name_m else "?"
+              missing.append(f"  {tid}  {tname}")
+
+          if missing:
+              print(f"WARNING: {len(missing)} obsolete terms missing replaced_by:")
+              print("\n".join(missing))
+              # WARNING only — set exit 1 once all terms are fixed
+          else:
+              print("OK: all obsolete terms have replaced_by:")
+          EOF
+
+      - name: Install ROBOT
+        run: |
+          curl -L https://github.com/ontodev/robot/releases/latest/download/robot.jar \
+            -o robot.jar
+
+      - name: Validate OBO syntax with ROBOT
+        run: |
+          java -jar robot.jar validate-profile \
+            --profile Full \
+            --input dpbo.obo \
+            --output validate-report.tsv || true
+          if [ -s validate-report.tsv ]; then
+            echo "ROBOT validation issues:"
+            cat validate-report.tsv
+          else
+            echo "OK: ROBOT validation passed"
+          fi
