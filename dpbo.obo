@@ -1741,13 +1741,6 @@ name: investigation type
 def: "Nucleic Acid Sequence Report is the root element of all MIxS compliant reports as standardized by Genomic Standards Consortium" []
 
 [Term]
-id: DPBO:0002008
-name: environment (feature)
-def: "Environmental feature level includes geographic environmental features. Compared to biome, feature is a descriptor of the more local environment. Examples include: harbor, cliff, or lake. " [ENVO:01000813]
-comment: EnvO (v 2013-06-14) terms can be found via the link: www.environmentontology.org/Browse-EnvO" []
-xref: ENVO:01000813
-
-[Term]
 id: DPBO:0002009
 name: environment (material)
 def: "The environmental material level refers to the material that was displaced by the sample, or material in which a sample was embedded, prior to the sampling event. Environmental material terms are generally mass nouns. Examples include: air, soil, or water. " [ENVO:00010483]
