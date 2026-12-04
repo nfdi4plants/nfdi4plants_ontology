@@ -29,10 +29,12 @@ jobs:
       - name: Check for malformed IDs
         run: |
           # DPBO IDs must be exactly 7 digits
-          BAD=$(grep "^id: DPBO:" dpbo.obo | grep -vE "^id: DPBO:[0-9]{7}$")
-          if [ -n "$BAD" ]; then
+          grep "^id: DPBO:" dpbo.obo | grep -vE "^id: DPBO:[0-9]{7}$" > /tmp/bad_ids.txt || true
+          if [ -s /tmp/bad_ids.txt ]; then
             echo "ERROR: malformed term IDs (must be DPBO:NNNNNNN):"
-            echo "$BAD"
+            cat /tmp/bad_ids.txt
+            echo "---"
+            echo "Total malformed: $(wc -l < /tmp/bad_ids.txt)"
             exit 1
           fi
           echo "OK: all IDs well-formed"
