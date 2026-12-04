@@ -1703,7 +1703,7 @@ def: "Column marking the start of metadata describing the mass spectrometry." []
 comment: as required by MetaboLights
 
 [Term]
-id: DPBO:00002008
+id: DPBO:0002008
 name: obsolete_environment (feature)
 def: "Environmental feature level includes geographic environmental features. Compared to biome, feature is a descriptor of the more local environment. Examples include: harbor, cliff, or lake. " []
 is_a: ObsoleteClass ! Obsolete Class
