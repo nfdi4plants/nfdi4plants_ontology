@@ -3477,46 +3477,57 @@ is_a: OBI:0001048 ! digital camera
 created_by: Kathryn Dumschott | ORCID: 0000-0002-9905-4011
 
 [Term]
-id: DPBO:1000189
-name: 01
-def: "white" []
-is_a: DPBO:1000125 ! microscope filter
-created_by: Kathryn Dumschott | ORCID: 0000-0002-9905-4011
-
-[Term]
 id: DPBO:1000190
-name: 01
-def: "white" []
+name: white microscope filter
+synonym: "01" RELATED []
+def: "A white or brightfield filter used in fluorescence microscopy." []
 is_a: DPBO:1000125 ! microscope filter
-created_by: Kathryn Dumschott | ORCID: 0000-0002-9905-4011
+created_by: Kathryn Dumschott
+property_value: http://purl.org/dc/elements/1.1/creator "https://orcid.org/0000-0002-9905-4011" xsd:string
+modified_by: Said Fathalla
+property_value: http://purl.org/dc/elements/1.1/contributor "https://orcid.org/0000-0002-2818-5890" xsd:string
 
 [Term]
 id: DPBO:1000191
-name: DIC
-def: "differential interference contrast" []
+name: DIC microscope filter
+synonym: "differential interference contrast" EXACT []
+def: "A differential interference contrast filter used to enhance contrast in unstained transparent specimens." []
 is_a: DPBO:1000125 ! microscope filter
-created_by: Kathryn Dumschott | ORCID: 0000-0002-9905-4011
+created_by: Kathryn Dumschott
+property_value: http://purl.org/dc/elements/1.1/creator "https://orcid.org/0000-0002-9905-4011" xsd:string
 
 [Term]
 id: DPBO:1000192
-name: 09
-def: "yellow" []
+name: yellow microscope filter
+synonym: "09" RELATED []
+def: "A yellow bandpass filter used in fluorescence microscopy." []
 is_a: DPBO:1000125 ! microscope filter
-created_by: Kathryn Dumschott | ORCID: 0000-0002-9905-4011
+created_by: Kathryn Dumschott
+property_value: http://purl.org/dc/elements/1.1/creator "https://orcid.org/0000-0002-9905-4011" xsd:string
+modified_by: Said Fathalla
+property_value: http://purl.org/dc/elements/1.1/contributor "https://orcid.org/0000-0002-2818-5890" xsd:string
 
 [Term]
 id: DPBO:1000193
-name: 10
-def: "green" []
+name: green microscope filter
+synonym: "10" RELATED []
+def: "A green bandpass filter used in fluorescence microscopy." []
 is_a: DPBO:1000125 ! microscope filter
-created_by: Kathryn Dumschott | ORCID: 0000-0002-9905-4011
+created_by: Kathryn Dumschott
+property_value: http://purl.org/dc/elements/1.1/creator "https://orcid.org/0000-0002-9905-4011" xsd:string
+modified_by: Said Fathalla
+property_value: http://purl.org/dc/elements/1.1/contributor "https://orcid.org/0000-0002-2818-5890" xsd:string
 
 [Term]
 id: DPBO:1000194
-name: 15
-def: "red" []
+name: red microscope filter
+synonym: "15" RELATED []
+def: "A red bandpass filter used in fluorescence microscopy." []
 is_a: DPBO:1000125 ! microscope filter
-created_by: Kathryn Dumschott | ORCID: 0000-0002-9905-4011
+created_by: Kathryn Dumschott
+property_value: http://purl.org/dc/elements/1.1/creator "https://orcid.org/0000-0002-9905-4011" xsd:string
+modified_by: Said Fathalla
+property_value: http://purl.org/dc/elements/1.1/contributor "https://orcid.org/0000-0002-2818-5890" xsd:string
 
 [Term]
 id: DPBO:1000195
