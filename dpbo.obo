@@ -1576,11 +1576,6 @@ name: chromatography pressure
 def: "Pressure used during chromatographic separation." []
 
 [Term]
-id: DPBO:0000167
-name: chromatography injection mode
-def: "Method of how the sample is introduced into the chromatography system." []
-
-[Term]
 id: DPBO:0000168
 name: post-column split
 def: "Chromatography setup where the flow coming out of the column is split into two or more paths after the separation has occurred." []
@@ -1900,10 +1895,13 @@ created_by: Dominik Brilhaus
 [Term]
 id: DPBO:0010015
 name: chromatography injection mode
-def: "This is to specify split / splitless runs during e.g. gas-chromatography." [OBI:0000525]
-comment: "Compare to http://purl.obolibrary.org/obo/OBI_0000525
-property_value: http://purl.org/dc/elements/1.1/creator http://orcid.org/0000-0001-9021-3197
+def: "The process of loading a sample into a gas chromatography system, which specifies split/splitless injection." [OBI:0000525]
+property_value: http://purl.org/dc/elements/1.1/creator "https://orcid.org/0000-0001-9021-3197" xsd:string
+property_value: http://purl.org/dc/elements/1.1/contributor "https://orcid.org/0000-0002-2818-5890" xsd:string
+property_value: http://purl.org/dc/elements/1.1/contributor "https://orcid.org/0000-0002-9905-4011" xsd:string
 created_by: Dominik Brilhaus
+modified_by: Said Fathalla
+modified_by: Kathryn Dumschott
 
 [Term]
 id: DPBO:1000003
